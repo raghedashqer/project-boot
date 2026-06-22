@@ -1,0 +1,21 @@
+$('.testimonial-carousel').owlCarousel({
+    loop:true,
+    margin:30,
+    autoplay:true,
+    autoplayTimeout:3000,
+    smartSpeed:1000,
+    dots:true,
+    nav:false,
+
+    responsive:{
+        0:{
+            items:1
+        },
+        768:{
+            items:2
+        },
+        992:{
+            items:3
+        }
+    }
+});

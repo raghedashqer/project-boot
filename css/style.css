@@ -1,0 +1,220 @@
+.top-bar {
+    background-color: #ffffff;
+    padding: 10px 0;
+    border-bottom: 1px solid #e5e5e5;
+    font-size: 15px;
+}
+.top-bar i {
+    color: #13C5DD;
+    margin-right: 6px;
+}
+.top-bar span {
+    color: #6c757d;
+    margin-right: 20px;
+}
+.social-icons a {
+    color: #6c757d;
+    font-size: 18px;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+.social-icons a:hover {
+    color: #13C5DD;
+}
+.navbar .nav-link {
+    color: #000;
+    font-weight: 600;
+    margin-left: 12px;
+}
+.navbar .nav-link.active {
+    color: #13C5DD !important;
+}
+.navbar .nav-link:hover {
+    color: #13C5DD !important;
+}
+.hero-section {
+    background-image: url("../images/OIP\ \(1\).webp") ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+    width: 100%; 
+    min-height: 600px;
+    display: flex; 
+    align-items: center;
+}
+.hero-section h5 {
+    color: white;
+    letter-spacing: 2px;
+}
+.hero-section h1 {
+    max-width: 700px;
+}
+.hero-section .btn {
+    font-weight: 600;
+}
+.about-img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.service-item {
+    background: #f8f9fa;
+    border-radius: 10px;
+    text-align: center;
+    padding: 40px 25px;
+    transition: 0.4s;
+}
+.service-item:hover {
+    box-shadow: 0 0 25px rgba(0,0,0,0.15);
+    transform: translateY(-5px);
+}
+.service-icon {
+    width: 90px;
+    height: 90px;
+    background: #13c5dd;
+    border-radius: 50%;
+    margin: 0 auto 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.service-icon i {
+    color: #fff;
+    font-size: 35px;
+}
+.btn-circle {
+    width: 45px;
+    height: 45px;
+    background: #13c5dd;
+    color: #fff;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    margin-top: 20px;
+}
+.btn-circle:hover {
+    background: #0fa7bc;
+    color: #fff;
+}
+.med-appointment {
+    background: linear-gradient(rgba(19, 197, 221, 0.9), rgba(19, 197, 221, 0.9)),url("../img/hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.btn-primary {
+    background-color: #13c5dd !important;
+    border-color: #13c5dd !important;
+    color: #fff;
+}
+.btn-primary:hover {
+    background-color: #0fa7bc;
+    border-color: #0fa7bc;
+}
+.price-overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+
+    background:rgba(29,42,77,.8);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.price-overlay h3{
+    margin-bottom:15px;
+}
+
+.price-overlay small{
+    font-size:18px;
+}
+
+.bg-light{
+    transition:.3s;
+}
+
+.bg-light:hover{
+    transform:translateY(-5px);
+}
+.form-control,
+.form-select {
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.form-control:focus,
+.form-select:focus {
+    box-shadow: none;
+    border-color: #13c5dd;
+}
+
+.input-group .btn {
+    border-radius: 0;
+}
+.find-doctor-section {
+    background-color: #13C5DD;
+}
+
+.find-doctor-section h1,
+.find-doctor-section h5,
+.find-doctor-section p {
+    color: #FFFFFF;
+}
+
+.find-doctor-section .border-bottom {
+    border-color: rgba(255, 255, 255, 0.3) !important;
+}
+.quote-btn{
+    width:60px;
+    height:60px;
+    background:#fff;
+    border-radius:50%;
+    position:absolute;
+    left:50%;
+    bottom:-30px;
+    transform:translateX(-50%);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.testimonial-item img{
+    width:120px !important;
+    height:120px !important;
+    object-fit:cover;
+}
+.footer-link{
+    color:#ffffff;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.footer-link:hover{
+    color:#13C5DD;
+    padding-left:5px;
+}
+
+.social-btn{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:#13C5DD;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.social-btn:hover{
+    background:white;
+    color:#13C5DD;
+}
